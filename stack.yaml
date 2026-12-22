@@ -1,8 +1,8 @@
-resolver: lts-20.4
+resolver: lts-22.36
 
 packages:
 - .
 
 extra-deps:
 - xmonad-0.18.0
-- xmonad-contrib-0.18.0
+- xmonad-contrib-0.18.1
