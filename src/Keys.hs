@@ -58,6 +58,7 @@ prefixMap =
     , ((0, xK_m)         , Shell.safePrompt Mpv "mpv" Config.promptConfig)
     , ((shiftMask, xK_w) , Window.windowPrompt Config.promptConfig Window.Goto Window.wsWindows)
     , ((0, xK_g)         , groupMap)
+    , ((0, xK_b)         , spawn "rofi -show windowcd")
     , ((0, xK_u)         , uploadCurrent)
     , ((shiftMask, xK_u) , uploadSection)
     ]
