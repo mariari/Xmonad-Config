@@ -32,6 +32,7 @@ import qualified XMonad.Layout.Simplest             as Simplest
 import qualified XMonad.Layout.WindowNavigation     as WindowNavigation
 import qualified XMonad.Layout.TrackFloating        as Track
 import qualified XMonad.Layout.SimpleFloat          as SimpleFloat
+import qualified XMonad.Layout.Fullscreen           as Full
 
 import qualified Configuration as Config
 import XMonad
@@ -42,6 +43,9 @@ import XMonad
 
 hook
   = ManageDocks.avoidStruts
+  -- fullscreenFull sits *inside* avoidStruts so fullscreen windows still
+  -- respect the bar, and M-b (ToggleStruts) can show/hide it over them.
+  $ Full.fullscreenFull
   $ NoBorders.smartBorders
   $ MultiTog.mkToggle (MultiTog.single Reflect.REFLECTY)
   $ MultiTog.mkToggle (MultiTog.single Reflect.REFLECTX)
