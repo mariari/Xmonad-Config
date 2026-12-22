@@ -11,7 +11,7 @@ import XMonad.Util.Themes as Themes
 import Data.List (subsequences)
 
 screenOrdering :: [XMonad.ScreenId]
-screenOrdering = [2,0,1,3]
+screenOrdering = [1,0,2,3]
 
 ws :: [String]
 ws = [ "一", "二", "三"
